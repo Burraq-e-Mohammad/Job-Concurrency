@@ -23,4 +23,4 @@ jobs:
         run: npm run build
 
       - name: Deploy App
-        run: echp "Deploying App"
+        run: echo "Deploying App"
